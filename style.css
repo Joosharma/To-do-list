@@ -81,7 +81,7 @@ ul li.checked{
 
 }
 ul li.checked::before{
-    background-image: url(imageA/checked1.png);
+    background-image: url(imageA/checked.png);
 }
 ul li span{
     position: absolute;
